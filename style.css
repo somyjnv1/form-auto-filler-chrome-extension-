@@ -1,0 +1,121 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    width: 380px;
+    max-height: 560px;
+    overflow-y: auto;
+    margin: 0;
+    padding: 14px 16px 18px;
+    color: #1a1a1a;
+    background: #fafafa;
+}
+
+h1 {
+    font-size: 1.1rem;
+    margin: 0 0 6px;
+    font-weight: 600;
+}
+
+h2 {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #555;
+    margin: 0 0 8px;
+    padding-top: 4px;
+    border-top: 1px solid #e0e0e0;
+}
+
+section:first-of-type h2 {
+    border-top: none;
+    padding-top: 0;
+}
+
+.hint {
+    font-size: 0.78rem;
+    color: #666;
+    margin: 0 0 12px;
+    line-height: 1.35;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="url"],
+input[type="file"],
+textarea {
+    width: 100%;
+    margin-bottom: 8px;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    background: #fff;
+}
+
+input[type="file"] {
+    padding: 6px;
+    font-size: 0.8rem;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 64px;
+    font-family: inherit;
+}
+
+.resume-status {
+    font-size: 0.8rem;
+    margin: 4px 0 8px;
+    color: #444;
+    word-break: break-all;
+}
+
+button {
+    width: 100%;
+    padding: 10px 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button#save {
+    background: #1a5fb4;
+    color: #fff;
+}
+
+button#save:hover {
+    background: #154a90;
+}
+
+button#fill {
+    background: #2ec27e;
+    color: #fff;
+    margin-top: 8px;
+}
+
+button#fill:hover {
+    background: #26a86a;
+}
+
+button.secondary {
+    background: #e8e8e8;
+    color: #333;
+    font-weight: 500;
+    margin-top: 4px;
+}
+
+button.secondary:hover {
+    background: #ddd;
+}
+
+.actions {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #e0e0e0;
+}

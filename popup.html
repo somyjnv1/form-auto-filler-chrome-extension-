@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Job Autofill</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <h1>Job Autofill</h1>
+    <p class="hint">Save your profile once, then click Autofill on an application page.</p>
+
+    <section>
+        <h2>Contact</h2>
+        <input id="firstName" type="text" placeholder="First name" autocomplete="given-name" />
+        <input id="lastName" type="text" placeholder="Last name" autocomplete="family-name" />
+        <input id="name" type="text" placeholder="Full name (if single field)" autocomplete="name" />
+        <input id="email" type="email" placeholder="Email" autocomplete="email" />
+        <input id="phone" type="tel" placeholder="Phone" autocomplete="tel" />
+        <input id="linkedin" type="url" placeholder="LinkedIn URL" />
+        <input id="portfolio" type="url" placeholder="Portfolio / website" />
+        <input id="github" type="url" placeholder="GitHub URL" />
+    </section>
+
+    <section>
+        <h2>Experience</h2>
+        <input id="currentTitle" type="text" placeholder="Current job title" />
+        <input id="currentCompany" type="text" placeholder="Current employer" />
+        <input id="yearsExperience" type="text" placeholder="Years of experience (e.g. 5)" />
+        <textarea id="skills" rows="3" placeholder="Key skills (comma-separated or short list)"></textarea>
+        <textarea id="summary" rows="4" placeholder="Professional summary (for large text areas)"></textarea>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <input id="degree" type="text" placeholder="Degree (e.g. B.S. Computer Science)" />
+        <input id="university" type="text" placeholder="School / university" />
+        <input id="graduationYear" type="text" placeholder="Graduation year" />
+    </section>
+
+    <section>
+        <h2>Location &amp; logistics</h2>
+        <input id="city" type="text" placeholder="City" />
+        <input id="state" type="text" placeholder="State / province" />
+        <input id="country" type="text" placeholder="Country" />
+        <input id="zip" type="text" placeholder="Postal / ZIP code" />
+        <input id="noticePeriod" type="text" placeholder="Notice period (e.g. 30 days)" />
+        <input id="willingToRelocate" type="text" placeholder="Willing to relocate? (Yes/No or details)" />
+        <input id="expectedSalary" type="text" placeholder="Expected salary / range (optional)" />
+    </section>
+
+    <section>
+        <h2>Work authorization</h2>
+        <input id="workAuthorization" type="text" placeholder="Authorized to work? (e.g. Yes — US citizen)" />
+        <input id="needSponsorship" type="text" placeholder="Need visa sponsorship? (Yes/No)" />
+    </section>
+
+    <section>
+        <h2>Cover letter</h2>
+        <textarea id="coverLetter" rows="5" placeholder="Default cover letter or intro paragraph"></textarea>
+    </section>
+
+    <section>
+        <h2>Resume</h2>
+        <p class="hint">Stored in this browser only (Chrome sync storage limit). PDF recommended; max ~4 MB.</p>
+        <input id="resumeFile" type="file" accept=".pdf,.doc,.docx,application/pdf" />
+        <p id="resumeLabel" class="resume-status">No resume saved.</p>
+        <button type="button" id="clearResume" class="secondary">Remove saved resume</button>
+    </section>
+
+    <div class="actions">
+        <button type="button" id="save">Save profile</button>
+        <button type="button" id="fill">Autofill this tab</button>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
